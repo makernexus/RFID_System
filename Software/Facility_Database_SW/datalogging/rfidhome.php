@@ -258,6 +258,7 @@ $authHeader = ob_get_clean();
                     <li><a href="rfidadminlog.php">Admin Activity Log</a></li>
                     <li><a href="user_management.php">Manage Report Website Users</a></li>
                     <li><a href="kiosk_setup.php">Manage Kiosk Tokens</a></li>
+                    <li><a href="rfidcurrentcheckinsJSON.php">Current CheckIns JSON (clientIDs)</a></li>
                 </ul>
             </div>
 
